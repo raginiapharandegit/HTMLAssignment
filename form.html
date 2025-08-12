@@ -1,0 +1,64 @@
+<div style="margin:auto;border: 2px solid #333; border-width: 3px;
+        padding: 20px;width:max-content;">
+<h1> <u>Job Application Form</h1></u>
+<form method="post" name="form">
+<div>
+    <label for="fname">Enter First Name:</label>
+    <input type="text" id="fname" name="fname" placeholder="Enter your First name" required>
+</div><br>
+<div>
+    <label for="lname">Enter Last Name:</label>
+    <input type="text" id="lname" name="lname" placeholder="Enter your Last name">
+</div><br>
+
+<div>
+    <label for="uemail">Enter Email:</label>
+    <input type="email" id="uemail" name="uemail" placeholder="Enter email" required>
+</div><br>
+
+<div>
+    <label for="pwd">Enter Password:</label>
+    <input type="password" id="pwd" name="pwd" placeholder="Enter password" min="3" max="8" required>
+</div><br>
+
+
+<div>
+    <label for="num">Enter Phone Number:</label>
+    <input type="tel" id="num" name="num" placeholder="Enter Phone Number" title="Please enter a 10-digit phone number" pattern="\d{10}" minlength="10" maxlength="10" required>
+</div><br>
+
+<div>
+    <label>Job Type:</label>
+    <label for="remote">Remote</label>
+    <input type="radio" id="remote" name="jobtype"  value="Reomte">
+    <label for="onsite">Onsite</label>
+    <input type="radio" id="onsite" name="jobtype"  value="Onsite">
+</div><br>
+
+<div>
+    <label>Skills:</label>
+    <label for="php">PHP</label>
+    <input type="checkbox" id="php" name="php">
+    <label for="java">Java</label>
+    <input type="checkbox" id="java" name="java">
+	<label for="javascript">Java Script</label>
+    <input type="checkbox" id="javascript" name="javascript">
+	<label for="jquery">Jquery</label>
+    <input type="checkbox" id="jquery" name="jquery">
+</div><br>
+
+<div>
+    <label>Choose City:</label>
+   <select>    
+    <option value="Mumbai">Mumbai</option>
+    <option value="Pune">Pune</option>
+    <option value="Nashik">Nashik</option>
+    </select>
+</div><br>
+<div>
+   <label for="upload">Upload Resume:</label>
+  <input type="file" id="resume" name="resume" required>
+</div><br>
+<button type="submit" value="Submit" style="margin-left:106px;background-color: tomato;width:100px;height:30px;">Apply</button>
+</form>
+</div>
